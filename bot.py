@@ -18,21 +18,21 @@ from aiohttp import web
 
 BOT_TOKEN = os.getenv("9263562372:AAGQ50BBbigfMtuvZKiy-n39o8kDMhHellI")
 ADMIN_ID = int(os.getenv("5954749708", "0"))
-WEBHOOK_HOST = os.getenv("WEBHOOK_HOST", "")
+WEBHOOK_HOST = os.getenv("https://laliga-bot-xf3f.onrender.com", "")
 WEBHOOK_PATH = "/webhook"
 WEBHOOK_URL = f"{WEBHOOK_HOST}{WEBHOOK_PATH}"
 PORT = int(os.getenv("PORT", "10000"))
 
 # ID премиум-эмодзи — замени на реальные
-EMOJI_HEART = "ВСТАВЬ_ID_СЕРДЦЕ"
-EMOJI_SHIELD = "ВСТАВЬ_ID_ЩИТ"
-EMOJI_PIN = "ВСТАВЬ_ID_ПИН"
-EMOJI_CHART = "ВСТАВЬ_ID_ГРАФИК"
-EMOJI_CAMERA = "ВСТАВЬ_ID_КАМЕРА"
-EMOJI_CROSS = "ВСТАВЬ_ID_КРЕСТ"
-EMOJI_CHECK = "ВСТАВЬ_ID_ГАЛОЧКА"
-EMOJI_HOURGLASS = "ВСТАВЬ_ID_ПЕСОЧНЫЕ_ЧАСЫ"
-EMOJI_CLIPBOARD = "ВСТАВЬ_ID_СПИСОК"
+EMOJI_HEART = "5267102644886853973"
+EMOJI_SHIELD = "5251203410396458957"
+EMOJI_PIN = "5794035320391475771"
+EMOJI_CHART = "5192777389721034415"
+EMOJI_CAMERA = "5195302250670476252"
+EMOJI_CROSS = "5210952531676504517"
+EMOJI_CHECK = "5206607081334906820"
+EMOJI_HOURGLASS = "5451646226975955576"
+EMOJI_CLIPBOARD = "5283187967425268516"
 
 bot = Bot(token=BOT_TOKEN)
 dp = Dispatcher(storage=MemoryStorage())
